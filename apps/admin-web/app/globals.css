@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-[radial-gradient(circle_at_top,_#fff7ed,_#ffffff_55%)] text-ink font-body;
+}
+
+a {
+  @apply text-inherit no-underline;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@trendlens/snap-integration",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo 'snap integration examples are source-only for MVP'",
+    "lint": "echo 'no-op'",
+    "typecheck": "echo 'no-op'",
+    "test": "echo 'no-op'"
+  }
+}

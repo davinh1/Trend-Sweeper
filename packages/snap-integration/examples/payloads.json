@@ -1,0 +1,25 @@
+{
+  "text_overlay": {
+    "templateId": "text-overlay",
+    "runtime": {
+      "headline": "Glow Up Check",
+      "subhead": "Show your version",
+      "palette": ["#0F172A", "#F97316", "#FDBA74"]
+    }
+  },
+  "face_overlay": {
+    "templateId": "face-accessory",
+    "runtime": {
+      "badgeText": "Glow mode",
+      "attachment": "sparkle_crown"
+    }
+  },
+  "interactive_reveal": {
+    "templateId": "tap-reveal",
+    "runtime": {
+      "promptText": "Tap to reveal your trend tier",
+      "revealText": "Trend unlocked",
+      "tapCount": 1
+    }
+  }
+}
